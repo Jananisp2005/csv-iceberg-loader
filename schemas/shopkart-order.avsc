@@ -1,0 +1,36 @@
+{
+  "type": "record",
+  "name": "ShopkartOrder",
+  "namespace": "com.shopkart",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "long"
+    },
+    {
+      "name": "customer_id",
+      "type": "int"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "amount",
+      "type": "double"
+    },
+    {
+      "name": "order_date",
+      "type": {
+        "type": "int",
+        "logicalType": "date"
+      }
+    },
+    {
+      "name": "payment_method",
+      "type": ["null", "string"],
+      "default": null
+    }
+  ]
+}
+

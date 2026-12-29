@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Spark
+spark-warehouse/
+
+# Sample data
+sample_data/*.csv
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
